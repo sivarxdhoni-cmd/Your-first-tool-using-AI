@@ -1,0 +1,25 @@
+
+{
+  "products": [
+    {
+      "name": "iPhone 15",
+      "price": 59999,
+      "currency": "INR"
+    },
+    {
+      "name": "Samsung Galaxy S24",
+      "price": 69999,
+      "currency": "INR"
+    },
+    {
+      "name": "OnePlus 12",
+      "price": 64999,
+      "currency": "INR"
+    },
+    {
+      "name": "iPhone 15 Pro",
+      "price": 129999,
+      "currency": "INR"
+    }
+  ]
+}
